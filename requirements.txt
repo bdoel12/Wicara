@@ -1,0 +1,13 @@
+# Wajib untuk menjalankan server (app.py)
+flask>=3.0
+mysql-connector-python>=8.4
+
+# Opsional: model kata (LSTM), huruf (MLP), dan tulis udara (CNN) - inferensi di app.py + pelatihan di train_wicara.py
+# TensorFlow butuh Python 3.10 - 3.12. Tanpa ini aplikasi tetap jalan dalam "Mode Simulasi".
+numpy
+tensorflow
+pillow            # pra-proses Tulis Udara (CNN)
+
+# Opsional: hanya untuk merekam dataset webcam (train_wicara.py record)
+opencv-python
+mediapipe==0.10.14
