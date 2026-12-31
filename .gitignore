@@ -1,0 +1,9 @@
+.wicara_secret
+.env
+__pycache__/
+venv/
+.venv/
+dataset/*
+dataset_huruf/*
+dataset_udara/*
+!**/.gitkeep
